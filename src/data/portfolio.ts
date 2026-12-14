@@ -55,6 +55,7 @@ export const certifications = [
 ];
 
 export const achievements = [
+  'Participated in a 36-hour hackathon at PSCMR — built CrashSentinelAI (live on Vercel)',
   'Participated in the 24-hour hackathon by NRI',
   'Event Coordinator — Quantum Hackathon (LBRCE)',
   'Event Coordinator — Srujana, Lakshya college fest (LBRCE)',
@@ -84,6 +85,25 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    id: 'crash-sentinel',
+    live: 'https://crushintel-ai.vercel.app/',
+    github: 'https://github.com/AmbatiJignan/crushintel-ai',
+    title: 'CrashSentinelAI',
+    genre: '36-Hour Hackathon • PSCMR • AI • Team Project',
+    logline: 'An AI-assisted accident investigation command center that cross-checks FIR statements, damage photos and skid-to-speed physics — with a human making every claim decision.',
+    stack: ['Next.js', 'React', 'Three.js', 'FastAPI', 'LangGraph', 'Gemini Vision', 'Vercel'],
+    build: [
+      'Built at a 36-hour hackathon at PSCMR as a team project: a forensic AI command center for accident investigation and insurance claim triage.',
+      'The system extracts multilingual FIR statements (English, Hindi, Telugu), inspects vehicle damage photos and runs deterministic skid-to-speed physics, orchestrated as a LangGraph pipeline that plans, acts, re-plans and flags missing evidence.',
+      'Generates a verified PDF dossier and a 3D accident reconstruction, and always routes the final claim decision to a human reviewer.',
+      'Deployed the web app on Vercel and pushed the full code to GitHub.',
+    ],
+    features: ['Multilingual FIR extraction', 'Vehicle photo damage analysis', 'Skid-to-speed physics solver', 'LangGraph autonomous investigator', '3D accident reconstruction', 'Verified PDF dossier', 'Human-in-the-loop review'],
+    metrics: [{ value: '36 hrs', label: 'Hackathon build' }, { value: '3', label: 'FIR languages' }],
+    palette: { from: '#1a0a02', via: '#7a2a06', to: '#0a0706', accent: '#ff7a3d' },
+    motif: 'shield',
+  },
   {
     id: 'franchise-ai',
     title: 'Agentic AI for Franchise Management',
@@ -192,6 +212,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'HTML', mono: 'Ht' },
       { name: 'CSS', mono: 'Cs' },
       { name: 'JavaScript', mono: 'Js' },
+      { name: 'Next.js', mono: 'Nx' },
     ],
   },
   {
@@ -215,6 +236,7 @@ export const skillCategories: SkillCategory[] = [
 
 /** Where a skill shows up — hovering/tapping a skill card reveals this. Only true cross-references. */
 export const skillEvidence: Record<string, string[]> = {
+  'Next.js': ['CrashSentinelAI'],
   HTML: ['Transport Management Website', 'FD Calculator', 'Products App'],
   CSS: ['Transport Management Website', 'FD Calculator', 'Products App'],
   JavaScript: ['Transport Management Website', 'FD Calculator', 'Products App'],
@@ -240,8 +262,8 @@ export const introSlides: IntroSlide[] = [
   },
   {
     kicker: 'Projects',
-    title: 'Five Projects',
-    lines: ['Agentic AI for Franchise Management', 'Transport Management · Quiz App · FD Calculator · Products App'],
+    title: 'Six Projects',
+    lines: ['CrashSentinelAI · Agentic AI for Franchise Management', 'Transport Management · Quiz App · FD Calculator · Products App'],
   },
   {
     kicker: 'Mindset',
